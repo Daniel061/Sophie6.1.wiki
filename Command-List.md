@@ -11,4 +11,6 @@ This is a list of **commands** to help a tester see what's happening in the back
 
 ## subject report
   returns the contents of the subject stack.
+## report last
+  returns information about how the last sentence was processed.
 
