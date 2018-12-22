@@ -1,0 +1,14 @@
+This is a list of **commands** to help a tester see what's happening in the back ground.
+
+## mood level
+  returns the current numeric mood level/frustration level of the program. 
+
+## cell report <word>
+  returns the information stored about the word.
+
+## exit or end or goodbye
+  terminates the program.
+
+## subject report
+  returns the contents of the subject stack.
+
