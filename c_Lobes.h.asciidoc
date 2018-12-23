@@ -2,9 +2,11 @@
 
 Lobes creates from the MemoryCell class storage points for everything the program learns. Access to the memory cells must pass through Lobes.
 
-In the model of the human brain this program tries to represent, the Lobes are the outer most layer that contain all the data. 
+In the model of the human brain this program tries to represent, the Lobes class is the outer most layer that contain all the data. 
 
 In order to protect the data, Lobes stands between Memory Cells and all others.
+
+Future code will include permissions based control of adding/changing these memory cells. 
 
 Below is the most current copy of the code as of;
 12/23/2018
