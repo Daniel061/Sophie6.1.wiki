@@ -1,7 +1,7 @@
 Welcome to the Baby6.1 wiki!
 
 
-This project is intended to result in a new form of machine learning / deep learning.
+This project is intended to result in a new form of machine learning / deep learning / AI.
 
 The concept is simple. The program starts with the most basic understanding level, something equivalent to a Baby.
 
