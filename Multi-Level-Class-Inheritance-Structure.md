@@ -1,13 +1,13 @@
 The core of Baby 6.1 is the Brain Class. This class inherits many other classes. Below are the relationships.
 
-### Memory Cell
-### C2Sentence
+### Memory Cell [Stand alone class]
+### C2Sentence  [stand alone class]
 
 * 1. # Lobes
   * 2. # Personality
-    * 3. # Language
-      * 4. # SubjectStack
-        * 5. # Sentence
+    * 3. # SubjectStack
+      * 4. # Sentence
+        * 5. # Language
           * 6. # Corext
             * 7. # ShortTermMemory
               * 8. # Medulla
