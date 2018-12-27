@@ -17,6 +17,6 @@ A fully developed Baby 6.1 will be able to interact and generated responses intu
 
 With context tracking, Baby 6.1 will be able to keep up with changing subjects and indirect speech patterns.
 
-In the end, Baby 6.1 may be the future of ML, AI and human computer interactions.
+In the end, Baby 6.1 may be the future of ML, AI and human to computer interactions.
 
 Welcome to the project!
