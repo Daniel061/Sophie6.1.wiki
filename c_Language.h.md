@@ -19,7 +19,7 @@ If the user responds with a positive response, the adjective is set, the noun is
 Next is a screen shot of this in action:
 
 
-
+![example](https://github.com/Daniel061/Baby6.1/blob/master/Language%20helper%20example.bmp)
 
 
 Below is the class current as of 12/26/2018
