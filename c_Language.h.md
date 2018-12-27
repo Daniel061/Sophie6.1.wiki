@@ -1,4 +1,24 @@
-This page is to describe the language helper and discuss problems and solutions:
+# This page is to describe the language helper and discuss problems and solutions:
+
+The language helper class purpose is to look at sentence patterns and assist, or assume certain unknown word types because of the structure. This is a powerful aid for Baby to learn new words quickly.
+
+This class is given the sentence structure as constructed by previous processes that try to set the word types from either by memory recall or definitions that the program already has. The predefined words are very limited but just enough to create a learning potential.
+
+Currently Baby does not store what has been learned so every new run is fresh. This is on purpose because until the program learns correctly, there is no need to store or write to disk, incorrect information. 
+
+The Flow for the language helper class is as follows:
+
+The user types in something like: The dog is black.<enter>
+The c_Brain.h class along with the c_Cortex.h class process the sentence down to this, duvu
+This represents Determiner, unknown, verb and unknown.
+Remember, this is first run so dog and black are unknown.
+The language helper sees the pattern duvu and provides the assumption of dnvu because a noun should follow a determiner.
+Once this is passed back, further processing tests to see if the unknown is an adjective by asking the user in a rephrase format.
+If the user responds with a positive response, the adjective is set, the noun is stored and the related adjective with verb usage is stored. 
+
+Next is a screen shot of this in action:
+
+
 
 
 
