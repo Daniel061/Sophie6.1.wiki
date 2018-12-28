@@ -1,7 +1,8 @@
 ## This is a brief description of Baby6.1 program flow.
 
-1. * [main()]
-1. *     The entry point with a while()loop that watches for an end command that terminates the program.
+1. * **[main()]**
+   
+         The entry point with a while()loop that watches for an end command that terminates the program.
 1. * [c_Brain.h::ProcessUserInput()]
 1. *     Receives user input from main()
 1. *     Runs a sub-process CheckForGreetings() to perform salutations if necessary
