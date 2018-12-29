@@ -13,5 +13,7 @@
   returns the contents of the subject stack.
 ## report last
   returns information about how the last sentence was processed.
+## report flow
+  dumps short term memory to the screen
 ## verbose
   turns on messages at various points of operation
