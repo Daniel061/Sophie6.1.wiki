@@ -17,14 +17,14 @@
          This routines checks memory and tries to set the word types in **c_Sentence.h::SetWordTypes()**
          It also uses the **c_Language.h** class to get assistance with these words.
 
-4. * **[c_Brain.h::FindSubject()]**
+4. * **[c_Cerebellum.h::FindSubject()]**
 
          This process looks at patterns and structures of the sentence to try and determine the subject matter.
 5. * **[c_Language.h::PatternReview]**
 
          Pattern review looks at the above created pattern and makes assumptions based on grammar rules and flow.
          The suggested new pattern is returned along with a confidence level.
-6. * **[c_Brain.h::FindSubject()]**
+6. * **[c_Cerebellum.h::FindSubject()]**
 
          This process is called again to see if after pattern review, a better subject location has been found.
 7. * **[c_Cortex.h::DecipherCurrentSentence()]**
