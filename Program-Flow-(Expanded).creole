@@ -125,7 +125,7 @@ c_Language.h::FindSubject() is called again.
 *       Associates the verb to the //Subject//.
 *       Associates the verb to the //IndirectObject//.
 *       Returns the number of new words.
-
+*       (NOTE) need to associate //Indirectobject //to //Subject //and vise versa here.
 
 
 ----
