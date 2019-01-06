@@ -1,0 +1,139 @@
+The following is a detailed description of the program flow upon the first run, no learned words or patterns.
+
+**main()** Gets the user input -> "the dog is black."
+
+
+----
+
+
+**c_Brain.h::ProcessUserInput** is called.
+
+*      The input data is parsed using a copy of **C_Sentence.h **called CommandCheck Sentence.
+*      **c_Brain.h::CommandTrap** is called which returns a control value.
+*      **c_Sentence.h::Parse** is called which operates on the normal class form.
+*      **c_Brain.h::CheckForGreetings** is called which returns a Boolean value.
+*      if NoGreeting represented by a false return from CheckForGreetings then
+*         CheckForCommand's return value of 0 allows for further processing, otherwise
+*         the control is returned (if Command or Greeting) to main for more input. 
+
+
+
+----
+
+The normal **Parse()** routine accomplishes the following:
+
+*       Sets //isQuestion// in c_Sentence based on the punctuation character of '?'.
+*       Tokenizes all words based on lowercase and stores that into **c_Sentence.WordTokens[x]**.
+*       Stores the original word value into **c_Sentence.Words[x]**.
+*       Stores the lowercase value into **c_Sentence.WordsLC[x]**.
+*       Sets the Contraction flag at **c_Sentence.IsContraction[x]**.
+*       ----where [x] is the location of each word in the sentence beginning at 0.
+
+
+----
+
+**c_Brain.h::SetWordTypes()** is called and for each word in //c_Sentence class//, performs the following tasks:
+
+*        Reads what **c_Sentence.Parse()** set the wordtype to.
+*        Reads what the wordtype is if it had been set in memory.
+*        Checks to see what **c_Language.FindWordType()** reports.
+*        Checks to see if the //MemoryCell// for this word has already been set.
+*        if Control parameter //doCorrection// is set to true
+*        ---sets the WordType to **c_Language.FindWordType** suggestion.
+*        ---else sets the WordType to that found in //memory//, usually u-unknown.
+
+
+
+----
+
+**c_Language::FindSubject()** is called which is tasked to do the following.
+
+    Picks the subject of the sentence based on the following protocol;
+
+#     Proper Noun
+#     Pronoun
+#     Noun
+#     Determiner Location +1
+#     Unknown word
+
+And then completes the following;
+
+*     Creates the new //Pattern//.
+*     Sets //Pattern// in **c_Sentence.h**
+*     Sets //IndirectObjectLocation// in **c_Sentence**.
+*     Sets //SubjectLocation //in **c_Sentence**.
+*     Returns Subject Location
+
+
+----
+
+**c_Language.h::PatternReview** is called next expected to do the following;
+
+*    Checks for //Joiner// words and matches word types around this.
+*    Checks to see if this **Pattern **is stored in //LeftLobeMemory //and pulls it into //CorrectedPattern //if so.
+*    ---if not, checks the **Pattern **against some predefined Pattern corrections and sets that.
+*    Returns corrected **Pattern **with a **ConfidenceLevel**.
+
+
+
+----
+
+**c_Language.h::FindSubject()** is called again.
+
+*    To see if a better subject location can be selected.
+*    --see above for operational details.
+
+
+
+----
+
+**c_Cortex.h::DecipherSentence()** is called.
+
+*       Builds an //UnderstandingLevel //based on known word types.
+*       Sets Pattern just scanned.
+*       Creates an //UnderstandingDegree //using the number of known words weighted against the word count.
+*       Switches processes based on //UnderstandingDegree//.
+*       In this example, an understanding degree of 75 is created so
+*       **C_Cortex.h::Handle75LevelUnderstanding **is called.
+
+#         Runs adjective tests by asking user a question.
+#         if response is positive, Sets the unknown word type to 'a' - adjective
+#         if negative, does nothing.
+
+
+----
+
+c_Language.h::FindSubject() is called again.
+
+      Testing to see if this step is still necessary.
+
+
+
+----
+
+**c_Brain.h::StoreWords()** is called.
+
+*       Scans **c_Sentence.WordTypes[x]**.
+*       Increases //WordCount //for new words.
+*       Calls **c_Lobes.h::InstallNewWords()** that uses a control feature called //Update//
+
+#              Stores all data about the word if //Update //is true.
+#              -- if not and //MemoryCell //hasn't been previously set, store the data.
+
+*       Associates adjective in the sentence to the //Subject//.
+*       Associates adjective in the sentence to the //IndirectObject//.
+*       Associates the verb to the //Subject//.
+*       Associates the verb to the //IndirectObject//.
+*       Returns the number of new words.
+
+
+
+----
+
+Control is return to **c_Brain **which finishes the following tasks;
+
+*      Rebuilds the final //Pattern//.
+*      Updates //ShortTermMemory//.
+*      Saves Pre and Post //Patterns //in //LeftLobeMemory//.
+*      Returns control to **main()**
+
