@@ -129,6 +129,7 @@ c_Language.h::FindSubject() is called again.
 *       Associates Noun to Noun if necessary in //RightLobeMemory//.
 *       Returns the number of new words.
 *       (NOTE) need to associate //Indirectobject //to //Subject //and vise versa here.
+*       ---Completed with Noun to Noun Association.
 
 
 ----
