@@ -60,9 +60,11 @@ And then completes the following;
 
 *     Creates the new //Pattern//.
 *     Sets //Pattern// in **c_Sentence.h**
-*     Sets //IndirectObjectLocation// in **c_Sentence**.
-*     Sets //SubjectLocation //in **c_Sentence**.
-*     Returns Subject Location
+*     Sets //IndirectObjectLocation// in **c_Sentence.h**.
+*     Sets //SubjectLocation //in **c_Sentence.h**.
+*     Sets //NounCount// in **c_Sentence.h**.
+*     Sets //VerbLocation// in **c_Sentence.h**.
+*     Returns Subject Location.
 
 
 ----
@@ -124,6 +126,7 @@ c_Language.h::FindSubject() is called again.
 *       Associates adjective in the sentence to the //IndirectObject//.
 *       Associates the verb to the //Subject//.
 *       Associates the verb to the //IndirectObject//.
+*       Associates Noun to Noun if necessary in //RightLobeMemory//.
 *       Returns the number of new words.
 *       (NOTE) need to associate //Indirectobject //to //Subject //and vise versa here.
 
