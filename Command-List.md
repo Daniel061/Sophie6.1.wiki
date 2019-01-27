@@ -2,23 +2,16 @@
 
 ## mood level  or moodlevel
   returns the current numeric mood level/frustration level of the program. 
-
-## cell report <word>
-  returns the information stored about the word.
-
 ## exit or end or goodbye
   terminates the program.
-
-## subject report
-  returns the contents of the subject stack.
 ## report last
   returns information about how the last sentence was processed.
-## report flow
-  dumps short term memory to the screen.
 ## verbose
   turns on messages at various points of operation.
 ## cell report (word to look up)
   Reports all data stored in c_MemoryCells about the (word to look up).
+
+  _example:_ cell report dog[enter]
 ## version
   Reports the version of the executable you are running.
 ## report flow
@@ -30,5 +23,7 @@
 ## subject report
   Lists all subjects set, in order of usage, last first
 ## pattern report (dnvu)
-  Shows the linkage of the requested pattern to to resolved pattern
+  Shows the linkage of the requested pattern to to resolved pattern.
+
+  _example:_ pattern report dnvu[enter]
 
