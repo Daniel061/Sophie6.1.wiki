@@ -1,4 +1,4 @@
-Welcome to the Baby6.1 wiki!
+Welcome to the Sophie6.1 Wiki!
 
 
 This project is intended to result in a new form of machine learning / deep learning / AI.
@@ -13,9 +13,9 @@ The program will learn based on the responses and grow, or not, based on the use
 
 The programs emotions will control the user and hopefully, make them understand what and what not to say based on the growth level.
 
-A fully developed Baby 6.1 will be able to interact and generated responses intuitive to the conversation as well as generate new topics that it seeks to learn.
+A fully developed Sophie 6.1 will be able to interact and generated responses intuitive to the conversation as well as generate new topics that it seeks to learn.
 
-With context tracking, Baby 6.1 will be able to keep up with changing subjects and indirect speech patterns.
+With context tracking, Sophie 6.1 will be able to keep up with changing subjects and indirect speech patterns.
 
 In the end, Baby 6.1 may be the future of ML, AI and human to computer interactions.
 
