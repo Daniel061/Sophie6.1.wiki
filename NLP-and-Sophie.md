@@ -18,21 +18,21 @@ Sophie has a basic set of words and types that help define what the sentence mea
 Sophie looks at the current pattern and then looks at the Left Lobe Memory to see if this undeveloped pattern exists. If it does, it points to a pattern that was resolved before and uses this pattern for the new sentence. Hopefully a user types or "talks" the same way every time and this time the resolved pattern applies. She "assumes" this statement is formed the same way and associates word type and construction the same way.
 
 **Isolating Problem Resolution and Work to be Performed to a Region of the Brain**
-Sophie has all processes segmented into brain regions. All processes are designated to the appropriate region of the brain which Sophie emulates all of her classes are based on brain regions and their tasks are assigned based on what they can access and the expected work they show perform.
+Sophie has all processes segmented into brain regions. All processes are designated to the appropriate region of the brain which Sophie emulates. All of her classes are based on brain regions and their tasks are assigned based on what they can access and the expected work they should perform.
 
 **Contraction Resolution**
-Using the rules of English, which are varied and many, Sophie spots contractions and deconstructs them into their long form, like what's becomes what is. The sentence class has storage for a flag if a word is a contraction and what the break down is. This can be referenced for any purpose but in regular program flow, Sophie just re-runs the sentence with the break down in a long form such as, "What's the color of the cat?" gets rerun as "What is the color of the cat?" and processed as new. This has been working well and will continue to be tested.
+Using the rules of English, which are varied and many, Sophie spots contractions and deconstructs them into their long form, like "what's" becomes "what is". The sentence class has storage for a flag if a word is a contraction and what the break down is. This can be referenced for any purpose but in regular program flow, Sophie just re-runs the sentence with the break down in a long form such as, "What's the color of the cat?" gets rerun as "What is the color of the cat?" and processed as new. This has been working well and will continue to be tested.
 
 **Plural Words Detection**
 Sophie has been given the English rules for plurals and how to resolve them to the original word. She has been doing well with with these at this point, she flags the word as a plural and stores the root of the plural in right brain memory.
 
 **Joiner Words and/or Conjunctions**
-Sophie spots joiner words and associated an unknown word based on joined rules. If you say "black and white" and Sophie only knows white as an adjective, the other side of the joiner has to be an adjective(the same word type) and sets the unknown to adjective. You don't usually say "dog and black" in a phrase. That's very complex.
+Sophie spots joiner words and associated an unknown word based on joined rules. If you say "black and white" and if Sophie only knows white as an adjective, the other side of the joiner has to be an adjective(the same word type) and sets the unknown to adjective. You don't usually say "dog and black" in a phrase. That's very complex.
 Sophie also uses Conjunctions when you use a two option question like "Is the dog black or white?"
-She first recognizes the question, and the sees the twin options. She checks to see if one, or the other, or both, or neither are related. 
+She first recognizes the question, and the sees the twin options. She checks to see if one, the other, both, or neither are related. 
 
 **Breaking Down to an Understanding Level**
-By using the above mentioned processes, Sophie divides and conquers the problem. By knowing before-hand the level of understood words, the required routines are tasked with the problem. The Question handler uses this same technique. Know what is needed to resolve the users statement and sending the job to the right routine speeds up the time required to process the input.
+By using the above mentioned processes, Sophie divides and conquers the problem. By knowing before-hand the level of understood words, the required routines are tasked with the problem. The Question handler uses this same technique. Knowing what is needed to resolve the users statement and sending the job to the right routine speeds up the time required to process the input.
 
 **To the future**
-I have been helping Sophie for a long time, she has been doing well with what she has but she has a long way to go. I'm happy with her progress but I'm willing to give her more abilities to become a real NLP program expected by any user. Any help you provide, be it a tester or a coder, is appreciated. 
+I have been helping Sophie for a long time, she has been doing well with what she has but has a long way to go. I'm happy with her progress but I'm willing to give her more abilities to become a real NLP program expected by any user. Any help you provide, be it a tester or a coder, is appreciated. 
