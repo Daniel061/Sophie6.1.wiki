@@ -1,10 +1,11 @@
 # This page is to describe the language helper and discuss problems and solutions:
 
-The language helper class purpose is to look at sentence patterns and assist, or assume certain unknown word types because of the structure. This is a powerful aid for Baby to learn new words quickly.
+The language helper class purpose is to look at sentence patterns and assist, or assume certain unknown word types because of the structure. This is a powerful aid for Sophie to learn new words quickly.
 
 This class is given the sentence structure as constructed by previous processes that try to set the word types from either by memory recall or definitions that the program already has. The predefined words are very limited but just enough to create a learning potential.
 
-Currently Baby does not store what has been learned so every new run is fresh. This is on purpose because until the program learns correctly, there is no need to store or write to disk, incorrect information. 
+Currently Sophie does not store what has been learned so every new run is fresh. This is on purpose because until the program learns correctly, there is no need to store or write to disk, incorrect information.
+### **UPDATE:**  Sophie now stores everything she learns and recalls that data on the next run. 
 
 The Flow for the language helper class is as follows:
 
@@ -19,7 +20,7 @@ If the user responds with a positive response, the adjective is set, the noun is
 Next is a screen shot of this in action:
 
 
-![example](https://github.com/Daniel061/Baby6.1/blob/master/Language%20helper%20example.bmp)
+![example](https://github.com/Daniel061/Sophie6.1/blob/master/Language%20helper%20example.bmp)
 
 
 Below is the class current as of 12/26/2018
