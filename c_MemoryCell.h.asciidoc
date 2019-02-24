@@ -1,10 +1,12 @@
 # This is a description of the stand alone class c_MemoryCell.
 
-This class is the storage point for all information the program learns. There are numerous attributes for each piece of information. This class is duplicated to form a group[_array_] of cells in the **c_Lobes** class called LeftLobeMemory[] and RightLobeMemory[]. **Baby 6.1** is a right brain humanoid, meaning it uses the right group[array] for primary storage and the left group[_array_] for linking storage and other things.
+This class is the storage point for all information the program learns. There are numerous attributes for each piece of information. This class is duplicated to form a group[_array_] of cells in the **c_Lobes** class called LeftLobeMemory[] and RightLobeMemory[]. **Sophie 6.1** is a right brain humanoid, meaning she uses the right group[map] for primary storage and the left group[map] for linking storage and other things.
 
 The cells[RightLobeMemory or LeftLobeMemory] provide functions to access and/or set the data to them. The data itself is PRIVATE. Future plans are to include code to control permissions as to who can write to it and who cannot, i.e. which functions. This will further protect the cell data.
 
 In the RightLobeMemory, all storage indices are referenced by the token value of the data. The routine **Tokenizer()** creates an unique integer representing the string. This becomes the address of the storage location. Any data requests for a string, i.e. "dog" is requested via its token value, such as 625. In this way, a string's memory location can be instantly located and recalled.
+
+**UPDATE: Sophie no longer uses arrays for memory cells. She now uses maps.**
 
 This method of storage does create an unordered repository but allows a no-search recall, i.e. instant. The draw back is that the array has to be large enough to handle the largest token value but in today's computing world, memory is not nearly as expensive as when I first started writing code. I see this trade-off for speed as acceptable.
 
