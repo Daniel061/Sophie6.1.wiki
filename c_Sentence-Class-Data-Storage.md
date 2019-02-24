@@ -1,4 +1,4 @@
-   One of the most used classes in Baby6.1 is the **c_Sentence.h** class. This class collects and stores large amounts of data about the phrase or question submitted by the user. Almost every other class refers to this data to be able to do their work via Sets and Gets. Ultimately, all this data is saved in **c_LongTermMemory** and **c_MemoryCells**. It can be looked up because it is referenced by a sentence token, a unique integer created by the characters in the sentence, much like a word token.
+   One of the most used classes in Sophie6.1 is the **c_Sentence.h** class. This class collects and stores large amounts of data about the phrase or question submitted by the user. Almost every other class refers to this data to be able to do their work via Sets and Gets. Ultimately, all this data is saved in **c_LongTermMemory** and **c_MemoryCells**. It can be looked up because it is referenced by a sentence token, a unique integer created by the characters in the sentence, much like a word token.
 
    Below is a list of variables and their descriptions;
 
@@ -50,7 +50,9 @@ This list will continue to grow as data about the phrase or question is acquired
 A note about **c_LongTermMemory**:
   The entire class, **c_Sentence.h** is copied and stored in an _unordered map_ that is referenced by Sentence Token. Another _vector_ stores the sentence order referenced by sentence token, for recall of what, in order, was stated by the user.
 
-A note about the fixed arrays:
+## **Depreciated**
+A note about the fixed arrays: 
+
   All _arrays_ will be converter to _dynamic arrays_ like _vector_ to prevent any over runs or out of bounds errors. This Wiki page will be updated when this is completed.
 
 This list is current as of version _**V6.1.005.01**_ at 01/26/2019
