@@ -1,4 +1,4 @@
-The core of Baby 6.1 is the Brain Class. This class inherits many other classes. Below are the relationships.
+The core of Sophie 6.1 is the Brain Class. This class inherits many other classes. Below are the relationships.
 
 Updated 01/06/2019
 ### Memory Cell [Stand alone class]
